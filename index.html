@@ -1,0 +1,149 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>แนะนำตัว — พฤทธิพร</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Kanit', sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 20px;
+    }
+
+    .profile-img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .profile-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .intro {
+      max-width: 500px;
+      background: rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      backdrop-filter: blur(6px);
+      animation: slideUp 1.5s ease-out;
+    }
+
+    .intro h2 {
+      margin-top: 0;
+      color: #ffe082;
+    }
+
+    .skills {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: rgba(255,255,255,0.15);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: 600;
+      transition: transform 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      background: rgba(255,255,255,0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 1rem;
+      background: rgba(0,0,0,0.2);
+      margin-top: 50px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>สวัสดีครับ ผมคือ <span style="color:#ffeb3b">พฤทธิพร</span></h1>
+    <p>นักเรียนที่หลงใหลในการพัฒนาเว็บไซต์และเทคโนโลยี AI</p>
+  </header>
+
+  <section class="container">
+    <div class="profile-img">
+      <img src="c:\Users\Acer\Downloads\235632220.png" alt="รูปโปรไฟล์" />
+    </div>
+
+    <div class="intro">
+      <h2>เกี่ยวกับฉัน</h2>
+      <p>ผมชื่อ <strong>พฤทธิพร</strong> ปัจจุบันกำลังศึกษาด้านคอมพิวเตอร์ สนใจการพัฒนาเว็บและปัญญาประดิษฐ์ (AI) อยากสร้างเว็บไซต์ที่สวยงามและมีประโยชน์ต่อผู้ใช้งาน</p>
+
+      <h3>ทักษะของฉัน</h3>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">AI Basics</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 พฤทธิพร | เว็บไซต์แนะนำตัวพร้อมแอนิเมชัน ✨
+  </footer>
+</body>
+</html>
